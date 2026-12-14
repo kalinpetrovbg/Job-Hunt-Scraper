@@ -1,43 +1,105 @@
 {
-  "mode": "demo",
-  "generated_at": "2026-12-14T09:46:07.989622+00:00",
+  "mode": "snapshot",
+  "generated_at": "2026-12-14T11:55:10.532288+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
     {
-      "title": "Python Backend Developer",
-      "company": "Example Studio",
+      "title": "Python Developer",
+      "company": "DIGITALL",
+      "city": "Sofia",
       "location": "Hybrid",
-      "url": ""
+      "url": "https://dev.bg/company/jobads/digitall-python-developer/"
     },
     {
-      "title": "Data Engineer",
-      "company": "Example Analytics",
-      "location": "Remote",
-      "url": ""
+      "title": "Lead Back-end Python Developer",
+      "company": "DXC Technology",
+      "city": "Sofia",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/dxc-technology-lead-back-end-python-developer/"
     },
     {
-      "title": "FastAPI Developer",
-      "company": "Example Systems",
-      "location": "Remote",
-      "url": ""
-    },
-    {
-      "title": "Python Automation Engineer",
-      "company": "Example Labs",
+      "title": "API Developer (PythonFastAPI, GCP Focus)",
+      "company": "Groupama",
+      "city": "Sofia",
       "location": "Hybrid",
-      "url": ""
+      "url": "https://dev.bg/company/jobads/groupama-api-developer-pythonfastapi-gcp-focus/"
     },
     {
-      "title": "Software Engineer — Python",
-      "company": "Example Systems",
-      "location": "On-site",
-      "url": ""
+      "title": "Senior Python Engineer",
+      "company": "HRLabs",
+      "city": "Sofia",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/"
     },
     {
-      "title": "Python Platform Engineer",
-      "company": "Example Studio",
+      "title": "Full-stack Developer (Python/Angular)",
+      "company": "HS Financial Technologies",
+      "city": "Sofia",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/hs-financial-technologies-full-stack-developer-python-angular/"
+    },
+    {
+      "title": "GenAI Engineer",
+      "company": "ICT Strypes",
+      "city": "",
       "location": "Remote",
-      "url": ""
+      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1-1/"
+    },
+    {
+      "title": "GenAI Engineer",
+      "company": "ICT Strypes",
+      "city": "Sofia",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1/"
+    },
+    {
+      "title": "Regular Python Developer",
+      "company": "ICT Strypes",
+      "city": "Sofia",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-2/"
+    },
+    {
+      "title": "Regular Python Developer",
+      "company": "ICT Strypes",
+      "city": "",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-5/"
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Insurify",
+      "city": "Sofia",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/insurify-senior-backend-engineer/"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Playtech",
+      "city": "Sofia",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/playtech-software-engineer/"
+    },
+    {
+      "title": "ServiceNow Developer",
+      "company": "Recruit Experts",
+      "city": "",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/recruit-experts-servicenow-developer/"
+    },
+    {
+      "title": "Odoo Developer (Python)",
+      "company": "Voidweb",
+      "city": "",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/voidweb-odoo-developer-python/"
+    },
+    {
+      "title": "Backend Developer – IoT Data Platform and AWS Cloud",
+      "company": "WaveTech",
+      "city": "Sofia",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/wavetech-backend-developer-iot-data-platform-and-aws-cloud/"
     }
   ]
 }
