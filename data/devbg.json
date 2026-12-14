@@ -1,0 +1,106 @@
+{
+  "mode": "snapshot",
+  "generated_at": "2026-12-14T11:55:10.532288+00:00",
+  "scope": "Python jobs returned by the DEV.BG mid-level filter for Sofia and remote work",
+  "jobs": [
+    {
+      "title": "Python Developer",
+      "company": "DIGITALL",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/digitall-python-developer/",
+      "city": "Sofia"
+    },
+    {
+      "title": "Lead Back-end Python Developer",
+      "company": "DXC Technology",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/dxc-technology-lead-back-end-python-developer/",
+      "city": "Sofia"
+    },
+    {
+      "title": "API Developer (PythonFastAPI, GCP Focus)",
+      "company": "Groupama",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/groupama-api-developer-pythonfastapi-gcp-focus/",
+      "city": "Sofia"
+    },
+    {
+      "title": "Senior Python Engineer",
+      "company": "HRLabs",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/",
+      "city": "Sofia"
+    },
+    {
+      "title": "Full-stack Developer (Python/Angular)",
+      "company": "HS Financial Technologies",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/hs-financial-technologies-full-stack-developer-python-angular/",
+      "city": "Sofia"
+    },
+    {
+      "title": "GenAI Engineer",
+      "company": "ICT Strypes",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1-1/",
+      "city": ""
+    },
+    {
+      "title": "GenAI Engineer",
+      "company": "ICT Strypes",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1/",
+      "city": "Sofia"
+    },
+    {
+      "title": "Regular Python Developer",
+      "company": "ICT Strypes",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-2/",
+      "city": "Sofia"
+    },
+    {
+      "title": "Regular Python Developer",
+      "company": "ICT Strypes",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-5/",
+      "city": ""
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Insurify",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/insurify-senior-backend-engineer/",
+      "city": "Sofia"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Playtech",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/playtech-software-engineer/",
+      "city": "Sofia"
+    },
+    {
+      "title": "ServiceNow Developer",
+      "company": "Recruit Experts",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/recruit-experts-servicenow-developer/",
+      "city": ""
+    },
+    {
+      "title": "Odoo Developer (Python)",
+      "company": "Voidweb",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/voidweb-odoo-developer-python/",
+      "city": ""
+    },
+    {
+      "title": "Backend Developer – IoT Data Platform and AWS Cloud",
+      "company": "WaveTech",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/wavetech-backend-developer-iot-data-platform-and-aws-cloud/",
+      "city": "Sofia"
+    }
+  ],
+  "source": "https://dev.bg/company/jobs/python/?_job_location=sofiya%2Cremote&_seniority=mid-level"
+}
