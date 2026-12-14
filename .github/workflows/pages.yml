@@ -33,7 +33,7 @@ jobs:
           if [ "$LIVE" = "true" ]; then
             python build_snapshot.py --live
           else
-            python build_snapshot.py
+            python build_snapshot.py --snapshot data/devbg.json
           fi
       - run: node --check dist/app.js
       - uses: actions/upload-artifact@v4

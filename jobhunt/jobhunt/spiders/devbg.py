@@ -42,8 +42,10 @@ class DevBgSpider(scrapy.Spider):
             if url in self.seen:
                 continue
             self.seen.add(url)
-            yield {"title": title, "company": company,
-                   "location": location_from_badges(listing.css(".badge ::text").getall()),
+            badges = listing.css(".badge ::text").getall()
+            city = "Sofia" if any(t.strip() in {"София", "Sofia"} for t in badges) else ""
+            yield {"title": title, "company": company, "city": city,
+                   "location": location_from_badges(badges),
                    "url": url}
         next_url = response.css('a[rel="next"]::attr(href), a.next.page-numbers::attr(href)').get()
         if next_url:
