@@ -7,16 +7,18 @@ on:
     - cron: '17 * * * *'
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: job-hunt-pages
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,17 +35,65 @@ jobs:
           else
             python build_snapshot.py
           fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - run: node --check dist/app.js
+      - uses: actions/upload-artifact@v4
         with:
-          path: dist
-  deploy:
+          name: dashboard
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
     needs: build
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pages: write
     steps:
-      - name: Publish
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: gh-pages
+      - uses: actions/download-artifact@v4
+        with:
+          name: dashboard
+          path: snapshot
+      - name: Publish only the dashboard files
+        shell: bash
+        run: |
+          for file in index.html style.css app.js logo.svg jobs.json; do
+            test -s "snapshot/$file" && test ! -L "snapshot/$file" || exit 1
+            cp "snapshot/$file" "$file"
+          done
+          touch .nojekyll
+          git add .nojekyll index.html style.css app.js logo.svg jobs.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Publish Job Hunt snapshot from ${GITHUB_SHA:0:8}"
+            git push origin HEAD:refs/heads/gh-pages
+          fi
+          echo "SITE_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Verify the Pages build for this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          builds="repos/$GITHUB_REPOSITORY/pages/builds"
+          for attempt in {1..30}; do
+            result=$(gh api "$builds" --jq "[.[] | select(.commit == \"$SITE_COMMIT\")][0].status // \"missing\"")
+            echo "$SITE_COMMIT $result"
+            case "$result" in
+              built) exit 0 ;;
+              errored) exit 1 ;;
+              missing)
+                # Some branch pushes need an explicit request. Allow for GitHub's queue first.
+                if [[ $attempt == 4 ]]; then
+                  gh api --method POST "$builds"
+                fi
+                ;;
+            esac
+            sleep 5
+          done
+          echo "::error::Timed out waiting for the Pages build."
+          exit 1

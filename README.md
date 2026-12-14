@@ -23,8 +23,8 @@ Open http://localhost:8000. Demo listings are fictional and clearly labeled. The
 
 ## GitHub Pages
 
-In Settings → Pages select GitHub Actions. The workflow builds on push, hourly schedule and manual dispatch, then uploads a fresh Pages artifact. To enable authorized live collection, set repository Actions variable `LIVE_SOURCE_AUTHORIZED` to `true`. Otherwise the workflow publishes the demo. Scheduled workflows may run late or be disabled after prolonged inactivity.
+GitHub Pages serves the root of the `gh-pages` branch. On pushes to `main`, hourly runs and manual dispatches from `main`, the workflow tests the dashboard, publishes only static files to `gh-pages` and verifies the Pages build for that commit. The dashboard reads only the current snapshot. Older published snapshots can remain in Git history. To enable authorized live collection, set repository Actions variable `LIVE_SOURCE_AUTHORIZED` to `true`. Otherwise the workflow publishes the demo. Scheduled workflows may run late or be disabled after prolonged inactivity.
 
-Expected site: https://kalinpetrovbg.github.io/job-hunt-scraper/
+[Open the Job Hunt dashboard](https://kalinpetrovbg.github.io/job-hunt-scraper/)
 
 The original source search is linked directly in the dashboard. No copied job descriptions, credentials or email addresses are published.
