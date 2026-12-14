@@ -1,8 +1,0 @@
-.venv
-.idea
-.env
-*.db
-*.iml
-*.xml
-*.sqlite
-.idea/

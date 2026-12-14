@@ -1,0 +1,43 @@
+{
+  "mode": "demo",
+  "generated_at": "2026-12-14T09:42:55.100642+00:00",
+  "scope": "Python · Mid-level · Sofia / Remote",
+  "jobs": [
+    {
+      "title": "Python Backend Developer",
+      "company": "Example Studio",
+      "location": "Hybrid",
+      "url": ""
+    },
+    {
+      "title": "Data Engineer",
+      "company": "Example Analytics",
+      "location": "Remote",
+      "url": ""
+    },
+    {
+      "title": "FastAPI Developer",
+      "company": "Example Systems",
+      "location": "Remote",
+      "url": ""
+    },
+    {
+      "title": "Python Automation Engineer",
+      "company": "Example Labs",
+      "location": "Hybrid",
+      "url": ""
+    },
+    {
+      "title": "Software Engineer — Python",
+      "company": "Example Systems",
+      "location": "On-site",
+      "url": ""
+    },
+    {
+      "title": "Python Platform Engineer",
+      "company": "Example Studio",
+      "location": "Remote",
+      "url": ""
+    }
+  ]
+}
