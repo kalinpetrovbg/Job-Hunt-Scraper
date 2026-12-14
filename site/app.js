@@ -1,0 +1,27 @@
+"use strict";
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+let jobs=[];
+function render(){
+ const q=$("search").value.trim().toLowerCase(), mode=$("location").value, company=$("company").value;
+ const rows=jobs.filter(j=>(j.title+" "+j.company).toLowerCase().includes(q)&&(!mode||j.location===mode)&&(!company||j.company===company));
+ $("status").textContent=rows.length+" matching listings";
+ $("jobs").replaceChildren(...rows.map(j=>{
+   const row=el("article",undefined,"job"), main=el("div"), h=el("h3");
+   let safe=false;try{const u=new URL(j.url);safe=u.protocol==="https:"&&u.hostname==="dev.bg"}catch{}
+   if(safe){const a=el("a",j.title+" ↗");a.href=j.url;a.target="_blank";a.rel="noopener noreferrer";h.append(a)}else h.textContent=j.title;
+   main.append(h,el("p",j.company));row.append(main,el("span",j.location,"mode"));return row;
+ }));
+}
+(async()=>{
+ try{
+  const r=await fetch("jobs.json",{cache:"no-cache"});if(!r.ok)throw Error("Snapshot unavailable");
+  const data=await r.json();jobs=data.jobs;
+  if(data.mode!=="live"){$("notice").hidden=false;$("notice").textContent="Demo data — fictional listings for portfolio purposes. No live job vacancies are represented."}
+  $("updated").textContent="Built "+new Date(data.generated_at).toLocaleString();
+  $("total").textContent=jobs.length;$("companies").textContent=new Set(jobs.map(j=>j.company)).size;
+  $("remote").textContent=jobs.filter(j=>j.location==="Remote").length;$("hybrid").textContent=jobs.filter(j=>j.location==="Hybrid").length;
+  [...new Set(jobs.map(j=>j.company))].sort().forEach(c=>{const o=el("option",c);o.value=c;$("company").append(o)});
+  ["search","location","company"].forEach(id=>$(id).addEventListener("input",render));render();
+ }catch(e){$("status").textContent="Unable to load snapshot. "+e.message}
+})();
