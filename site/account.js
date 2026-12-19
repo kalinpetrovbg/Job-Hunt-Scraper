@@ -40,6 +40,20 @@
  $("account-close").onclick=()=>$("account-dialog").close();
  $("account-switch").onclick=()=>view(mode==="register"?"login":"register");
  $("account-logout").onclick=()=>run(async()=>{await api("logout","POST");profile=null;view("login");$("account-dialog").close()});
+ $("cv-analyze").onclick=()=>run(async()=>{
+  const file=$("cv-file").files[0];
+  if(!file||file.size>5*1024*1024)throw Error("Select a PDF or DOCX up to 5 MB.");
+  message("Analyzing CV…");
+  const csrf=await fetch("/api/csrf",{cache:"no-store"});
+  if(!csrf.ok)throw Error("Session unavailable");
+  const body=new FormData();body.append("cv",file);
+  const response=await fetch("/api/cv",{method:"POST",body,headers:{"X-CSRFToken":(await csrf.json()).token}});
+  const result=await response.json();
+  if(!response.ok)throw Error(result.error||"CV analysis failed");
+  const existing=$("profile-skills").value.split(",").map(s=>s.trim()).filter(Boolean);
+  $("profile-skills").value=[...new Set([...existing,...result.skills])].join(", ");
+  $("cv-file").value="";message("Review extracted skills and save your profile.");
+ });
  $("account-form").onsubmit=e=>{e.preventDefault();run(async()=>{
   if(mode==="profile"){const result=await api("profile","PUT",{skills:$("profile-skills").value.split(",").map(s=>s.trim()).filter(Boolean)});profile.skills=result.skills;message("Profile saved.");return}
   const data={username:$("account-name").value,password:$("account-password").value};
