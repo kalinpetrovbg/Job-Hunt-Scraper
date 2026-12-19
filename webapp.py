@@ -31,7 +31,7 @@ def create_app(config=None):
     app.config.update(SECRET_KEY=os.environ.get("JOB_HUNT_SECRET"),
                       SQLALCHEMY_DATABASE_URI="sqlite:///jobhunt.sqlite3",
                       SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SECURE=True,
-                      SESSION_COOKIE_SAMESITE="Lax", MAX_CONTENT_LENGTH=65536)
+                      SESSION_COOKIE_SAMESITE="Lax", MAX_CONTENT_LENGTH=6 * 1024 * 1024)
     app.config.update(config or {})
     if not app.secret_key:
         raise RuntimeError("Set JOB_HUNT_SECRET")
@@ -108,6 +108,24 @@ def create_app(config=None):
         current_user.skills = list(dict.fromkeys(s.strip() for s in skills))
         db.session.commit()
         return jsonify(skills=current_user.skills)
+
+    @app.post("/api/cv")
+    @login_required
+    @limiter.limit("3 per minute")
+    def analyze_cv():
+        from cv_parser import extract_text, extract_skills, MAX_BYTES
+        upload = request.files.get("cv")
+        if not upload:
+            return jsonify(error="Select a CV file"), 400
+        try:
+            text = extract_text(upload.filename or "", upload.stream.read(MAX_BYTES + 1))
+        except Exception:
+            return jsonify(error="Unable to read CV. Use a readable PDF or DOCX up to 5 MB."), 400
+        try:
+            skills = extract_skills(text)
+        except Exception:
+            return jsonify(error="AI model unavailable or returned invalid data"), 503
+        return jsonify(skills=skills)
 
     @app.get("/")
     def index():
