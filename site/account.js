@@ -1,7 +1,7 @@
 "use strict";
 (()=>{
  const $=id=>document.getElementById(id);
- let profile=null,mode="login",busy=false;
+ let profile=null,mode="login",busy=false,available=false;
  const message=t=>$("account-message").textContent=t;
  async function api(path,method="GET",data){
   const options={method,credentials:"same-origin",cache:"no-store",headers:{}};
@@ -27,11 +27,16 @@
   $("account-switch").hidden=p;$("account-switch").textContent=r?"Back to login":"Create account";
   $("account-logout").hidden=!p;
   if(p)$("profile-skills").value=(profile.skills||[]).join(", ");
-  $("account-open").textContent=profile?"My profile":"Log in";
+  $("account-open").title=profile?"My profile":"Log in";
   message("");
  }
  async function run(fn){if(busy)return;busy=true;$("account-submit").disabled=true;try{await fn()}catch(e){message(e.message)}finally{busy=false;$("account-submit").disabled=false}}
- $("account-open").onclick=()=>{view(profile?"profile":"login");$("account-dialog").showModal()};
+ $("account-open").onclick=()=>{view(profile?"profile":"login");$("credentials").hidden=!available||mode==="profile";$("account-submit").hidden=!available;$("account-switch").hidden=!available||mode==="profile";if(!available)message("Accounts will be available when the backend is deployed.");$("account-dialog").showModal()};
+ $("settings-open").onclick=()=>$("settings-dialog").showModal();
+ $("settings-close").onclick=()=>$("settings-dialog").close();
+ const sort=$("default-sort");try{const saved=localStorage.getItem("jobhunt-sort");if(["new","company"].includes(saved))sort.value=saved}catch{}
+ $("sort").value=sort.value;
+ sort.onchange=()=>{try{localStorage.setItem("jobhunt-sort",sort.value)}catch{}$("sort").value=sort.value;$("sort").dispatchEvent(new Event("input"))};
  $("account-close").onclick=()=>$("account-dialog").close();
  $("account-switch").onclick=()=>view(mode==="register"?"login":"register");
  $("account-logout").onclick=()=>run(async()=>{await api("logout","POST");profile=null;view("login");$("account-dialog").close()});
@@ -43,5 +48,5 @@
  })};
  // Static Pages demo must never collect credentials.
  if(location.hostname.endsWith(".github.io"))return;
- api("profile").then(p=>{profile=p;view(p?"profile":"login");$("account-open").hidden=false}).catch(()=>{});
+ api("profile").then(p=>{available=true;profile=p;view(p?"profile":"login");$("account-open").hidden=false}).catch(()=>{});
 })();
