@@ -25,6 +25,6 @@ Open http://localhost:8000. The public dashboard uses a dated snapshot of the DE
 
 GitHub Pages serves the root of the `gh-pages` branch. On pushes to `main`, hourly runs and manual dispatches from `main`, the workflow tests the dashboard, publishes only static files to `gh-pages` and verifies the Pages build for that commit. The dashboard reads only the current snapshot. Older published snapshots can remain in Git history. To enable authorized live collection, set repository Actions variable `LIVE_SOURCE_AUTHORIZED` to `true`. Otherwise the workflow uses `data/devbg.json` and preserves its collection time on every build. Replace this file with the reviewed `dist/jobs.json` from a live run to update the saved snapshot. Scheduled workflows may run late or be disabled after prolonged inactivity.
 
-[Open the Job Hunt dashboard](https://kalinpetrovbg.github.io/job-hunt-scraper/)
+[Open the Job Hunt dashboard](https://kalinpetrovbg.github.io/Job-Hunt-Scraper/)
 
 The original source search is linked directly in the dashboard. No copied job descriptions, credentials or email addresses are published.
