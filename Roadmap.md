@@ -4,9 +4,12 @@ Goal: evolve the static job explorer into a personalized job intelligence platfo
 
 ## P0 — Reliable job data (implementation started)
 - [ ] Verify authorized live collection and detail selectors against real listings.
-- [ ] Publish enriched snapshot with company logos, technology names/icons and actual posting dates.
-- [ ] Verify technology filters, newest-first sorting and Tech Market Radar in production.
+- [x] Publish enriched snapshot with company logos, technology names/icons and actual posting dates.
+- [x] Display technology filters, sorting controls and Tech Market Radar in production.
+- [ ] Verify filter and sorting behavior end to end.
 - [ ] Add parser fixtures, missing-data handling and deployment smoke tests.
+
+- [x] Responsive UI with project branding and enriched job cards.
 
 ## P1 — Accounts and personalized matching
 - [ ] Build Flask backend and SQLite schema.
@@ -38,6 +41,8 @@ Unknown requirements must not produce a misleading match score. Missing posting 
 Update this roadmap alongside every project change. Record implementation, test and deployment status separately; mark tasks complete only when their acceptance criteria are verified. Keep the next priority current.
 
 ## Progress
+
+P0: public UI milestones checked above; remaining verification is open. P1: implementation reported, not yet verified in production.
 As of 2026-12-19, the public UI has been observed displaying enriched listings, company logos, technology icons, posting ages, technology filters and Market Radar. Full source authorization, parser coverage and deployment smoke tests remain to be verified. P1 authentication and profile implementation has been reported, but production deployment and end-to-end verification remain pending.
 
 Next priority: PDF/DOCX CV upload and automatic skill extraction, followed by profile-based Smart Job Match. Verify the existing backend and profile functionality before marking P1 tasks complete.
