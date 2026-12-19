@@ -36,6 +36,7 @@ jobs:
             python build_snapshot.py --snapshot data/devbg.json
           fi
       - run: node --check dist/app.js
+      - run: node --check dist/account.js
       - run: node --test tests/matching.test.js
       - uses: actions/upload-artifact@v4
         with:
@@ -62,12 +63,12 @@ jobs:
       - name: Publish only the dashboard files
         shell: bash
         run: |
-          for file in index.html style.css app.js logo.svg brand-logo.svg matching.js jobs.json; do
+          for file in index.html style.css app.js logo.svg brand-logo.svg matching.js account.js jobs.json; do
             test -s "snapshot/$file" && test ! -L "snapshot/$file" || exit 1
             cp "snapshot/$file" "$file"
           done
           touch .nojekyll
-          git add .nojekyll index.html style.css app.js logo.svg brand-logo.svg matching.js jobs.json
+          git add .nojekyll index.html style.css app.js logo.svg brand-logo.svg matching.js account.js jobs.json
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
