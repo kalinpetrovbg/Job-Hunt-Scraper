@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-19T11:03:02.958127+00:00",
+  "generated_at": "2026-12-19T11:07:56.080433+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
     {
@@ -10,7 +10,37 @@
       "location": "Hybrid",
       "url": "https://dev.bg/company/jobads/digitall-python-developer/",
       "posted_at": "2026-12-01",
-      "company_logo": "https://dev.bg/wp-content/uploads/2022/05/digitall_logo-120x16.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2022/05/digitall_logo-120x16.png",
+      "tech_stack": [
+        {
+          "name": "FastAPI",
+          "icon": "https://dev.bg/wp-content/uploads/2023/08/fastapi.png"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/postgresql-logo.png"
+        },
+        {
+          "name": "Pydantic",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/pydantic-copy.jpg"
+        },
+        {
+          "name": "pytest",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/pytest_logo.svg-copy.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "REST APIs",
+          "icon": "https://dev.bg/wp-content/uploads/2026/08/rest-api-logo-copy.png"
+        },
+        {
+          "name": "SQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
+        }
+      ]
     },
     {
       "title": "Lead Back-end Python Developer",
@@ -19,7 +49,25 @@
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/dxc-technology-lead-back-end-python-developer/",
       "posted_at": "2026-12-13",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/dxc-logo-2025.svg-copy-120x20.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/dxc-logo-2025.svg-copy-120x20.png",
+      "tech_stack": [
+        {
+          "name": "AWS",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/aws-icon-2048x2048-274bm1xi-copy.png"
+        },
+        {
+          "name": "Lambda",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/1024px-half-life_lambda_logo.svg-copy.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "S3",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/s3-logo.png"
+        }
+      ]
     },
     {
       "title": "Senior Python Engineer",
@@ -28,7 +76,25 @@
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/",
       "posted_at": "2026-11-24",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/04/schwarzdigits_logo_primary_horizontal_pos_rgb-120x26.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/04/schwarzdigits_logo_primary_horizontal_pos_rgb-120x26.png",
+      "tech_stack": [
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "NoSQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/nosql-logo.jpg"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "SQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
+        }
+      ]
     },
     {
       "title": "Full-stack Developer (Python/Angular)",
@@ -37,7 +103,29 @@
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/hs-financial-technologies-full-stack-developer-python-angular/",
       "posted_at": "2026-12-10",
-      "company_logo": "https://dev.bg/wp-content/uploads/2018/08/hsft_logo-120x23.jpg"
+      "company_logo": "https://dev.bg/wp-content/uploads/2018/08/hsft_logo-120x23.jpg",
+      "tech_stack": [
+        {
+          "name": "Angular",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/angular-logo.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
+        },
+        {
+          "name": "Object-oriented programming",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/object-oriented-programming-copy.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        }
+      ]
     },
     {
       "title": "GenAI Engineer",
@@ -46,7 +134,25 @@
       "location": "Remote",
       "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1-1/",
       "posted_at": "2026-12-04",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
+      "tech_stack": [
+        {
+          "name": "Gen AI",
+          "icon": "https://dev.bg/wp-content/uploads/2025/03/gen-ai-logo.png"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/typescript-logo.png"
+        }
+      ]
     },
     {
       "title": "GenAI Engineer",
@@ -55,7 +161,25 @@
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1/",
       "posted_at": "2026-12-04",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
+      "tech_stack": [
+        {
+          "name": "Gen AI",
+          "icon": "https://dev.bg/wp-content/uploads/2025/03/gen-ai-logo.png"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/typescript-logo.png"
+        }
+      ]
     },
     {
       "title": "Regular Python Developer",
@@ -64,7 +188,29 @@
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-2/",
       "posted_at": "2026-11-24",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
+      "tech_stack": [
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Git",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
+        },
+        {
+          "name": "Linux/UNIX",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/linux.unix_.jpg"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "Valgrind",
+          "icon": "https://dev.bg/wp-content/uploads/2024/02/valgrind.png"
+        }
+      ]
     },
     {
       "title": "Regular Python Developer",
@@ -73,7 +219,29 @@
       "location": "Remote",
       "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-5/",
       "posted_at": "2026-11-24",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
+      "tech_stack": [
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Git",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
+        },
+        {
+          "name": "Linux/UNIX",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/linux.unix_.jpg"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "Valgrind",
+          "icon": "https://dev.bg/wp-content/uploads/2024/02/valgrind.png"
+        }
+      ]
     },
     {
       "title": "Software Sync Engineer",
@@ -82,7 +250,33 @@
       "location": "Remote",
       "url": "https://dev.bg/company/jobads/ict-strypes-software-sync-engineer-3/",
       "posted_at": "2026-12-15",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
+      "tech_stack": [
+        {
+          "name": "C/C++",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/c-logo.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Git",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
+        },
+        {
+          "name": "GitHub",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/github-logo.png"
+        },
+        {
+          "name": "Linux",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/linux-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        }
+      ]
     },
     {
       "title": "Software Sync Engineer",
@@ -91,7 +285,33 @@
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/ict-strypes-software-sync-engineer-4/",
       "posted_at": "2026-12-15",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
+      "tech_stack": [
+        {
+          "name": "C/C++",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/c-logo.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Git",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
+        },
+        {
+          "name": "GitHub",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/github-logo.png"
+        },
+        {
+          "name": "Linux",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/linux-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        }
+      ]
     },
     {
       "title": "Senior Backend Engineer",
@@ -100,7 +320,49 @@
       "location": "Hybrid",
       "url": "https://dev.bg/company/jobads/insurify-senior-backend-engineer/",
       "posted_at": "2026-11-24",
-      "company_logo": "https://dev.bg/wp-content/uploads/2019/04/insurify-logo-120x29.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2019/04/insurify-logo-120x29.png",
+      "tech_stack": [
+        {
+          "name": "Amazon DynamoDB",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/dynamodb.png"
+        },
+        {
+          "name": "Django",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/django-off-copy.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "MySQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/mysql_logo2.png"
+        },
+        {
+          "name": "Node.js",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/nodejs-logo.png"
+        },
+        {
+          "name": "NoSQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/nosql-logo.jpg"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "Redis",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/redis-logo.png"
+        },
+        {
+          "name": "Redshift",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/redshift.png"
+        },
+        {
+          "name": "SQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
+        }
+      ]
     },
     {
       "title": "Python Developer",
@@ -109,7 +371,37 @@
       "location": "Hybrid",
       "url": "https://dev.bg/company/jobads/nemetschek-bulgaria-python-developer/",
       "posted_at": "2026-12-18",
-      "company_logo": "https://dev.bg/wp-content/uploads/2018/06/nemetschek_logo-new-copy-120x27.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2018/06/nemetschek_logo-new-copy-120x27.png",
+      "tech_stack": [
+        {
+          "name": "AWS",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/aws-icon-2048x2048-274bm1xi-copy.png"
+        },
+        {
+          "name": "Azure",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/azure-logo-copy.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Google Cloud",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/google-cloud-logo-1.png"
+        },
+        {
+          "name": "Object-oriented programming",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/object-oriented-programming-copy.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "REST APIs",
+          "icon": "https://dev.bg/wp-content/uploads/2026/08/rest-api-logo-copy.png"
+        }
+      ]
     },
     {
       "title": "Software Engineer",
@@ -118,7 +410,21 @@
       "location": "Hybrid",
       "url": "https://dev.bg/company/jobads/playtech-software-engineer/",
       "posted_at": "2026-11-22",
-      "company_logo": "https://dev.bg/wp-content/uploads/2019/02/playtech-logo-new-107x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2019/02/playtech-logo-new-107x40.png",
+      "tech_stack": [
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "SQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
+        }
+      ]
     },
     {
       "title": "ServiceNow Developer",
@@ -127,7 +433,37 @@
       "location": "Remote",
       "url": "https://dev.bg/company/jobads/recruit-experts-servicenow-developer/",
       "posted_at": "2026-11-30",
-      "company_logo": "https://dev.bg/wp-content/uploads/2025/10/re_logo_bluegold-60x40.jpg"
+      "company_logo": "https://dev.bg/wp-content/uploads/2025/10/re_logo_bluegold-60x40.jpg",
+      "tech_stack": [
+        {
+          "name": "Angular",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/angular-logo.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Git",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
+        },
+        {
+          "name": "Perl",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/perl-copy.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "ServiceNow",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/servicenow-logo.png"
+        }
+      ]
     },
     {
       "title": "SOFTWARE ENGINEER – DEV TOOLS IN STACKIT CLOUD (m/f/d)",
@@ -136,7 +472,25 @@
       "location": "Hybrid",
       "url": "https://dev.bg/company/jobads/schwarz-digits-bulgaria-software-engineer-dev-tools-in-stackit-cloud-m-f-d/",
       "posted_at": "2026-12-15",
-      "company_logo": "https://dev.bg/wp-content/uploads/2020/04/schwarzdigits_logo_primary_horizontal_pos_rgb-120x26.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/04/schwarzdigits_logo_primary_horizontal_pos_rgb-120x26.png",
+      "tech_stack": [
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Go",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/go-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "Terraform",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/terraform-logo.png"
+        }
+      ]
     },
     {
       "title": "Odoo Developer (Python)",
@@ -145,7 +499,37 @@
       "location": "Remote",
       "url": "https://dev.bg/company/jobads/voidweb-odoo-developer-python/",
       "posted_at": "2026-11-30",
-      "company_logo": "https://dev.bg/wp-content/uploads/2023/04/color-icon-voidweb-37x40.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2023/04/color-icon-voidweb-37x40.png",
+      "tech_stack": [
+        {
+          "name": "Bulgarian",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/bg-flag-copy.jpg"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Git",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
+        },
+        {
+          "name": "Odoo Framework",
+          "icon": "https://dev.bg/wp-content/uploads/2023/08/odoo-copy.png"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/postgresql-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "XML",
+          "icon": "https://dev.bg/wp-content/uploads/2024/02/xml-copy.png"
+        }
+      ]
     },
     {
       "title": "Backend Developer – IoT Data Platform and AWS Cloud",
@@ -154,7 +538,53 @@
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/wavetech-backend-developer-iot-data-platform-and-aws-cloud/",
       "posted_at": "2026-12-04",
-      "company_logo": "https://dev.bg/wp-content/uploads/2026/12/wavetech-logo-2-120x12.png"
+      "company_logo": "https://dev.bg/wp-content/uploads/2026/12/wavetech-logo-2-120x12.png",
+      "tech_stack": [
+        {
+          "name": "Amazon DynamoDB",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/dynamodb.png"
+        },
+        {
+          "name": "AWS",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/aws-icon-2048x2048-274bm1xi-copy.png"
+        },
+        {
+          "name": "AWS Cognito",
+          "icon": "https://dev.bg/wp-content/uploads/2024/10/aws-cognito.png"
+        },
+        {
+          "name": "Bulgarian",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/bg-flag-copy.jpg"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
+        },
+        {
+          "name": "JSON",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/json-logo.png"
+        },
+        {
+          "name": "Lambda",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/1024px-half-life_lambda_logo.svg-copy.png"
+        },
+        {
+          "name": "Node.js",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/nodejs-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "REST APIs",
+          "icon": "https://dev.bg/wp-content/uploads/2026/08/rest-api-logo-copy.png"
+        }
+      ]
     }
   ]
 }
