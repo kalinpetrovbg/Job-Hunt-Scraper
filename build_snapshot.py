@@ -21,6 +21,12 @@ def normalize(rows):
         if not row.get("title") or not row.get("company"):
             continue
         jobs[url] = {k: str(row.get(k, "")) for k in ("title", "company", "city", "location", "url")}
+        job = jobs[url]
+        for key in ("posted_at", "posted_label", "company_logo"):
+            if isinstance(row.get(key), str) and row[key]:
+                job[key] = row[key]
+        if isinstance(row.get("tech_stack"), list):
+            job["tech_stack"] = [s for s in row["tech_stack"] if isinstance(s, dict) and isinstance(s.get("name"), str)]
     return sorted(jobs.values(), key=lambda r: (r["company"].casefold(), r["title"].casefold(), r["url"]))
 
 DEMO = [
