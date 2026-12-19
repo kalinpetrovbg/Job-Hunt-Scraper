@@ -61,12 +61,12 @@ jobs:
       - name: Publish only the dashboard files
         shell: bash
         run: |
-          for file in index.html style.css app.js logo.svg jobs.json; do
+          for file in index.html style.css app.js logo.svg brand-logo.svg jobs.json; do
             test -s "snapshot/$file" && test ! -L "snapshot/$file" || exit 1
             cp "snapshot/$file" "$file"
           done
           touch .nojekyll
-          git add .nojekyll index.html style.css app.js logo.svg jobs.json
+          git add .nojekyll index.html style.css app.js logo.svg brand-logo.svg jobs.json
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
