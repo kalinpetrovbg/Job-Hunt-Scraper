@@ -98,6 +98,25 @@ class DevBgSpider(scrapy.Spider):
                 continue
             icon = img.attrib.get("data-src") or img.attrib.get("src") if img else None
             skills[name.casefold()] = {"name": name, "icon": response.urljoin(icon) if icon else ""}
+        # DEV.BG also renders requirements as standalone images and category links.
+        headings = response.xpath('//*[self::h2 or self::h3 or self::h4 or self::h5 or self::h6][contains(normalize-space(.), "Tech Stack")]')
+        for heading in headings:
+            for scope in heading.xpath('following-sibling::*[1] | parent::*[count(.//h1 | .//h2 | .//h3 | .//h4 | .//h5 | .//h6)=1]'):
+                for img in scope.css("img"):
+                    name = (img.attrib.get("alt") or img.attrib.get("title") or "").strip()
+                    icon = img.attrib.get("data-src") or img.attrib.get("src")
+                    if name and icon and name.casefold() not in {"image", "logo", "icon"}:
+                        skills[name.casefold()] = {"name": name, "icon": response.urljoin(icon)}
+                for link in scope.css('a[href*="/jobs/"], a[href*="/skill/"]'):
+                    img = link.css("img")
+                    name = (img.attrib.get("alt", "") if img else "").strip() or link.attrib.get("title", "").strip()
+                    if not name:
+                        slug = urlsplit(link.attrib.get("href", "")).path.rstrip("/").split("/")[-1]
+                        if slug == "python":
+                            name = "Python"
+                    if name:
+                        icon = (img.attrib.get("data-src") or img.attrib.get("src")) if img else None
+                        skills[name.casefold()] = {"name": name, "icon": response.urljoin(icon) if icon else ""}
         if skills:
             row["tech_stack"] = list(skills.values())
         yield row
