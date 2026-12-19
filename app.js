@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
 let jobs=[];
 const skills=j=>Array.isArray(j.tech_stack)?j.tech_stack:[];
-function image(url,alt){try{const u=new URL(url);if(u.protocol!=="https:"||!(u.hostname==="dev.bg"||u.hostname.endsWith(".dev.bg")))return null;const img=el("img");img.src=u.href;img.alt=alt;img.loading="lazy";img.addEventListener("error",()=>img.remove());return img}catch{return null}}
+function image(url,alt){try{const u=new URL(url);if(u.protocol!=="https:"||!(u.hostname==="dev.bg"||u.hostname.endsWith(".dev.bg")))return null;const img=el("img");img.referrerPolicy="no-referrer";img.src=u.href;img.alt=alt;img.loading="lazy";img.addEventListener("error",()=>img.remove());return img}catch{return null}}
 function age(j){const t=Date.parse(j.posted_at);if(!Number.isFinite(t))return j.posted_label?j.posted_label+" (at collection)":"Date unavailable";const h=Math.max(0,Math.floor((Date.now()-t)/3600000));return h<1?"Less than an hour ago":h<24?h+"h ago":Math.floor(h/24)+"d ago"}
 
 function render(){
@@ -30,7 +30,7 @@ function render(){
   [...new Set(jobs.map(j=>j.company))].sort().forEach(c=>{const o=el("option",c);o.value=c;$("company").append(o)});
   const counts=new Map();for(const job of jobs)for(const name of new Set(skills(job).map(s=>s.name)))counts.set(name,(counts.get(name)||0)+1);
   [...counts.keys()].sort().forEach(name=>{const o=el("option",name);o.value=name;$("technology").append(o)});
-  $("tech-stats").replaceChildren(...([...counts].sort((a,b)=>b[1]-a[1]).slice(0,12).map(([name,count])=>el("span",name+" · "+count,"tech-chip"))));if(!counts.size)$("tech-stats").textContent="Technology data not available in this snapshot.";
+  $("tech-stats").replaceChildren(...([...counts].sort((a,b)=>b[1]-a[1]).slice(0,12).map(([name,count])=>(()=>{const row=el("div",undefined,"radar-row"),label=el("div",undefined,"radar-label"),track=el("div",undefined,"radar-track"),fill=el("div",undefined,"radar-fill");label.append(el("span",name),el("strong",String(count)));fill.style.width=(100*count/Math.max(1,jobs.length))+"%";track.append(fill);row.append(label,track);return row})())));if(!counts.size)$("tech-stats").textContent="Technology data not available in this snapshot.";
   ["search","location","company","technology","sort"].forEach(id=>$(id).addEventListener("input",render));render();
  }catch(e){$("status").textContent="Unable to load snapshot. "+e.message}
 })();
