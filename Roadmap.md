@@ -16,7 +16,8 @@ Goal: evolve the static job explorer into a personalized job intelligence platfo
 - [ ] Username registration, login and logout; recovery workflow later.
 - [ ] SQLite profiles scoped to authenticated user IDs.
 - [ ] Editable skills, experience, seniority and preferences.
-- [ ] Local PDF/DOCX CV parsing; explicit review before saving extracted skills. No original CV retention by default.
+- [ ] PDF/DOCX CV parsing and editable skill review (implementation committed; tests and deployment pending).
+- [ ] Configurable local Ollama Qwen2.5 1.5B model; verify inference, resource usage and privacy in production.
 - [ ] Normalize skills and aliases; distinguish explicit requirements from unknown data.
 - [ ] Smart Job Match: explainable skill coverage, missing skills and Best Match sorting.
 - [ ] Test authentication, isolation, parsing and matching; protect session secrets and enforce CSRF.
@@ -32,7 +33,7 @@ Goal: evolve the static job explorer into a personalized job intelligence platfo
 - [ ] Accessibility, responsive layout, performance and privacy controls.
 
 ## Architecture
-Flask serves the existing frontend and API on the same origin; Scrapy JSON snapshots + Flask-Login, Werkzeug PBKDF2-SHA256 and SQLAlchemy/SQLite for private profiles. GitHub Pages remains a public demo. No paid AI API required for initial matching. Source collection must respect authorization and source restrictions. CV text is processed locally where feasible; no third-party AI transmission by default.
+Flask serves the existing frontend and API on the same origin; Scrapy JSON snapshots + Flask-Login, Werkzeug PBKDF2-SHA256 and SQLAlchemy/SQLite for private profiles. GitHub Pages remains a public demo. No paid AI API required for initial matching. Source collection must respect authorization and source restrictions. CV text is processed on the backend with local Ollama; JOB_HUNT_MODEL selects the model and JOB_HUNT_OLLAMA_URL selects the trusted inference endpoint. No third-party AI transmission by default.
 
 ## Acceptance criteria
 Unknown requirements must not produce a misleading match score. Missing posting dates must not be invented. Account deletion must remove personal profile data. Public listings remain available without login. Production completion requires passing tests and verified deployment.
@@ -47,3 +48,5 @@ As of 2026-12-19, the public UI has been observed displaying enriched listings, 
 
 Next priority: PDF/DOCX CV upload and automatic skill extraction, followed by profile-based Smart Job Match. Verify the existing backend and profile functionality before marking P1 tasks complete.
 
+
+CV update: parser, authenticated upload API and profile review UI committed. Next: parser/API tests, local model setup and backend deployment. GitHub Pages remains static.
