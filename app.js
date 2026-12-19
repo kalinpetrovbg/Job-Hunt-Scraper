@@ -10,7 +10,7 @@ function render(){
    const row=el("article",undefined,"job"), main=el("div"), h=el("h3");
    let safe=false;try{const u=new URL(j.url);safe=u.protocol==="https:"&&u.host==="dev.bg"&&u.pathname.startsWith("/company/jobads/")}catch{}
    if(safe){const a=el("a",j.title+" ↗");a.href=j.url;a.target="_blank";a.rel="noopener noreferrer";h.append(a)}else h.textContent=j.title;
-   main.append(h,el("p",[j.company,j.city].filter(Boolean).join(" · ")));const badge=el("span",j.location,"mode");badge.dataset.mode=j.location;row.append(main,badge);return row;
+   main.dataset.initials=(j.company||"Job").trim().split(/\s+/).slice(0,2).map(w=>w[0]).join("").toUpperCase();main.append(h,el("p",[j.company,j.city].filter(Boolean).join(" · ")));const badge=el("span",j.location,"mode");badge.dataset.mode=j.location;row.append(main,badge);return row;
  }));
 }
 (async()=>{
