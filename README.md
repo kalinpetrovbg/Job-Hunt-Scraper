@@ -1,5 +1,7 @@
 # Job Hunt Scraper
 
+<img src="site/brand-logo.svg" alt="Job Hunt Scraper logo" width="280">
+
 A lightweight Python job explorer demonstrating Scrapy, data extraction, snapshot generation and automated static deployment.
 
 ## Architecture
