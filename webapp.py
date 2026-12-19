@@ -39,6 +39,8 @@ def create_app(config=None):
     login.init_app(app)
     CSRFProtect(app)
     limiter = Limiter(get_remote_address, app=app, storage_uri="memory://")
+    # Keep a strong reference even when rate limiting is disabled in tests.
+    app.extensions["jobhunt_limiter"] = limiter
     with app.app_context():
         db.create_all()
 
