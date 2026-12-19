@@ -1,6 +1,6 @@
 {
-  "mode": "snapshot",
-  "generated_at": "2026-12-14T11:55:10.532288+00:00",
+  "mode": "live",
+  "generated_at": "2026-12-19T11:03:02.958127+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
     {
@@ -8,98 +8,153 @@
       "company": "DIGITALL",
       "city": "Sofia",
       "location": "Hybrid",
-      "url": "https://dev.bg/company/jobads/digitall-python-developer/"
+      "url": "https://dev.bg/company/jobads/digitall-python-developer/",
+      "posted_at": "2026-12-01",
+      "company_logo": "https://dev.bg/wp-content/uploads/2022/05/digitall_logo-120x16.png"
     },
     {
       "title": "Lead Back-end Python Developer",
       "company": "DXC Technology",
       "city": "Sofia",
       "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/dxc-technology-lead-back-end-python-developer/"
-    },
-    {
-      "title": "API Developer (PythonFastAPI, GCP Focus)",
-      "company": "Groupama",
-      "city": "Sofia",
-      "location": "Hybrid",
-      "url": "https://dev.bg/company/jobads/groupama-api-developer-pythonfastapi-gcp-focus/"
+      "url": "https://dev.bg/company/jobads/dxc-technology-lead-back-end-python-developer/",
+      "posted_at": "2026-12-13",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/dxc-logo-2025.svg-copy-120x20.png"
     },
     {
       "title": "Senior Python Engineer",
       "company": "HRLabs",
       "city": "Sofia",
       "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/"
+      "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/",
+      "posted_at": "2026-11-24",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/04/schwarzdigits_logo_primary_horizontal_pos_rgb-120x26.png"
     },
     {
       "title": "Full-stack Developer (Python/Angular)",
       "company": "HS Financial Technologies",
       "city": "Sofia",
       "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/hs-financial-technologies-full-stack-developer-python-angular/"
+      "url": "https://dev.bg/company/jobads/hs-financial-technologies-full-stack-developer-python-angular/",
+      "posted_at": "2026-12-10",
+      "company_logo": "https://dev.bg/wp-content/uploads/2018/08/hsft_logo-120x23.jpg"
     },
     {
       "title": "GenAI Engineer",
       "company": "ICT Strypes",
       "city": "",
       "location": "Remote",
-      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1-1/"
+      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1-1/",
+      "posted_at": "2026-12-04",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
     },
     {
       "title": "GenAI Engineer",
       "company": "ICT Strypes",
       "city": "Sofia",
       "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1/"
+      "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1/",
+      "posted_at": "2026-12-04",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
     },
     {
       "title": "Regular Python Developer",
       "company": "ICT Strypes",
       "city": "Sofia",
       "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-2/"
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-2/",
+      "posted_at": "2026-11-24",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
     },
     {
       "title": "Regular Python Developer",
       "company": "ICT Strypes",
       "city": "",
       "location": "Remote",
-      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-5/"
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-5/",
+      "posted_at": "2026-11-24",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+    },
+    {
+      "title": "Software Sync Engineer",
+      "company": "ICT Strypes",
+      "city": "",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/ict-strypes-software-sync-engineer-3/",
+      "posted_at": "2026-12-15",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
+    },
+    {
+      "title": "Software Sync Engineer",
+      "company": "ICT Strypes",
+      "city": "Sofia",
+      "location": "Not specified",
+      "url": "https://dev.bg/company/jobads/ict-strypes-software-sync-engineer-4/",
+      "posted_at": "2026-12-15",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png"
     },
     {
       "title": "Senior Backend Engineer",
       "company": "Insurify",
       "city": "Sofia",
       "location": "Hybrid",
-      "url": "https://dev.bg/company/jobads/insurify-senior-backend-engineer/"
+      "url": "https://dev.bg/company/jobads/insurify-senior-backend-engineer/",
+      "posted_at": "2026-11-24",
+      "company_logo": "https://dev.bg/wp-content/uploads/2019/04/insurify-logo-120x29.png"
+    },
+    {
+      "title": "Python Developer",
+      "company": "Nemetschek Bulgaria",
+      "city": "Sofia",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/nemetschek-bulgaria-python-developer/",
+      "posted_at": "2026-12-18",
+      "company_logo": "https://dev.bg/wp-content/uploads/2018/06/nemetschek_logo-new-copy-120x27.png"
     },
     {
       "title": "Software Engineer",
       "company": "Playtech",
       "city": "Sofia",
       "location": "Hybrid",
-      "url": "https://dev.bg/company/jobads/playtech-software-engineer/"
+      "url": "https://dev.bg/company/jobads/playtech-software-engineer/",
+      "posted_at": "2026-11-22",
+      "company_logo": "https://dev.bg/wp-content/uploads/2019/02/playtech-logo-new-107x40.png"
     },
     {
       "title": "ServiceNow Developer",
       "company": "Recruit Experts",
       "city": "",
       "location": "Remote",
-      "url": "https://dev.bg/company/jobads/recruit-experts-servicenow-developer/"
+      "url": "https://dev.bg/company/jobads/recruit-experts-servicenow-developer/",
+      "posted_at": "2026-11-30",
+      "company_logo": "https://dev.bg/wp-content/uploads/2025/10/re_logo_bluegold-60x40.jpg"
+    },
+    {
+      "title": "SOFTWARE ENGINEER – DEV TOOLS IN STACKIT CLOUD (m/f/d)",
+      "company": "Schwarz Digits Bulgaria",
+      "city": "Sofia",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/schwarz-digits-bulgaria-software-engineer-dev-tools-in-stackit-cloud-m-f-d/",
+      "posted_at": "2026-12-15",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/04/schwarzdigits_logo_primary_horizontal_pos_rgb-120x26.png"
     },
     {
       "title": "Odoo Developer (Python)",
       "company": "Voidweb",
       "city": "",
       "location": "Remote",
-      "url": "https://dev.bg/company/jobads/voidweb-odoo-developer-python/"
+      "url": "https://dev.bg/company/jobads/voidweb-odoo-developer-python/",
+      "posted_at": "2026-11-30",
+      "company_logo": "https://dev.bg/wp-content/uploads/2023/04/color-icon-voidweb-37x40.png"
     },
     {
       "title": "Backend Developer – IoT Data Platform and AWS Cloud",
       "company": "WaveTech",
       "city": "Sofia",
       "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/wavetech-backend-developer-iot-data-platform-and-aws-cloud/"
+      "url": "https://dev.bg/company/jobads/wavetech-backend-developer-iot-data-platform-and-aws-cloud/",
+      "posted_at": "2026-12-04",
+      "company_logo": "https://dev.bg/wp-content/uploads/2026/12/wavetech-logo-2-120x12.png"
     }
   ]
 }
