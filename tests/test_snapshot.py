@@ -48,6 +48,7 @@ def test_city_does_not_imply_office_work():
           <a class="overlay-link" href="/company/jobads/python/"></a>
         </article>"""
     response = HtmlResponse(url=SOURCE, body=html.encode(), encoding="utf-8")
-    row, = DevBgSpider().parse(response)
+    request, = DevBgSpider().parse(response)
+    row = request.cb_kwargs["row"]
     assert row["location"] == "Not specified"
     assert row["city"] == "Sofia"
