@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.12'
           cache: pip
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt -r requirements-web.txt
       - run: python -m pytest -q
       - run: python -m compileall -q jobhunt build_snapshot.py
       - name: Build current snapshot
