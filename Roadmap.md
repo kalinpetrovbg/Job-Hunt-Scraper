@@ -34,5 +34,11 @@ Flask serves the existing frontend and API on the same origin; Scrapy JSON snaps
 ## Acceptance criteria
 Unknown requirements must not produce a misleading match score. Missing posting dates must not be invented. Account deletion must remove personal profile data. Public listings remain available without login. Production completion requires passing tests and verified deployment.
 
+## Maintenance rule
+Update this roadmap alongside every project change. Record implementation, test and deployment status separately; mark tasks complete only when their acceptance criteria are verified. Keep the next priority current.
+
 ## Progress
-P0 enrichment code exists but live data and deployment are not yet verified. P1 matching engine is the first independent implementation target; authentication backend implementation started; production deployment pending.
+As of 2026-12-19, the public UI has been observed displaying enriched listings, company logos, technology icons, posting ages, technology filters and Market Radar. Full source authorization, parser coverage and deployment smoke tests remain to be verified. P1 authentication and profile implementation has been reported, but production deployment and end-to-end verification remain pending.
+
+Next priority: PDF/DOCX CV upload and automatic skill extraction, followed by profile-based Smart Job Match. Verify the existing backend and profile functionality before marking P1 tasks complete.
+
