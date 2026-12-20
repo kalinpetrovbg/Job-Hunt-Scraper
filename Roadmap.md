@@ -50,3 +50,5 @@ Next priority: PDF/DOCX CV upload and automatic skill extraction, followed by pr
 
 
 CV update: parser, authenticated upload API and profile review UI committed. Next: parser/API tests, local model setup and backend deployment. GitHub Pages remains static.
+
+PR validation: a read-only workflow runs the Python and JavaScript tests and builds the saved snapshot before merge. GitHub Actions verification is pending on the first run.

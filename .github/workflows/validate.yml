@@ -1,0 +1,29 @@
+name: Validate pull request
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-web.txt
+      - run: pip install -r requirements.txt -r requirements-web.txt
+      - run: python -m pytest -q
+      - run: python -m compileall -q jobhunt build_snapshot.py webapp.py cv_parser.py
+      - run: python build_snapshot.py --snapshot data/devbg.json
+      - run: node --check dist/app.js
+      - run: node --check dist/account.js
+      - run: node --check dist/matching.js
+      - run: node --test tests/matching.test.js
