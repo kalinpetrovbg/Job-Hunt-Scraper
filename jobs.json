@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-22T18:02:59.930221+00:00",
+  "generated_at": "2026-12-22T23:18:18.220268+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
     {
@@ -159,8 +159,8 @@
       "company": "ICT Strypes",
       "city": "Sofia",
       "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-2/",
-      "posted_at": "2026-11-24",
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-1-1-1-1/",
+      "posted_at": "2026-12-22",
       "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
       "tech_stack": [
         {
@@ -190,8 +190,8 @@
       "company": "ICT Strypes",
       "city": "",
       "location": "Remote",
-      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-5/",
-      "posted_at": "2026-11-24",
+      "url": "https://dev.bg/company/jobads/ict-strypes-regular-python-developer-1/",
+      "posted_at": "2026-12-22",
       "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
       "tech_stack": [
         {
@@ -283,57 +283,6 @@
         {
           "name": "Python",
           "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
-        }
-      ]
-    },
-    {
-      "title": "Senior Backend Engineer",
-      "company": "Insurify",
-      "city": "Sofia",
-      "location": "Hybrid",
-      "url": "https://dev.bg/company/jobads/insurify-senior-backend-engineer/",
-      "posted_at": "2026-11-24",
-      "company_logo": "https://dev.bg/wp-content/uploads/2019/04/insurify-logo-120x29.png",
-      "tech_stack": [
-        {
-          "name": "Amazon DynamoDB",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/dynamodb.png"
-        },
-        {
-          "name": "Django",
-          "icon": "https://dev.bg/wp-content/uploads/2023/07/django-off-copy.png"
-        },
-        {
-          "name": "English",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
-        },
-        {
-          "name": "MySQL",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/mysql_logo2.png"
-        },
-        {
-          "name": "Node.js",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/nodejs-logo.png"
-        },
-        {
-          "name": "NoSQL",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/nosql-logo.jpg"
-        },
-        {
-          "name": "Python",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
-        },
-        {
-          "name": "Redis",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/redis-logo.png"
-        },
-        {
-          "name": "Redshift",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/redshift.png"
-        },
-        {
-          "name": "SQL",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
         }
       ]
     },
