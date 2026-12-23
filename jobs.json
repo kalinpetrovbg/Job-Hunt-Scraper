@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-23T06:15:30.801095+00:00",
+  "generated_at": "2026-12-23T14:04:26.717977+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
     {
@@ -66,6 +66,45 @@
         {
           "name": "S3",
           "icon": "https://dev.bg/wp-content/uploads/2023/06/s3-logo.png"
+        }
+      ]
+    },
+    {
+      "title": "Senior Python Engineer",
+      "company": "HRLabs",
+      "city": "Sofia",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/",
+      "posted_at": "2026-12-23",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
+      "tech_stack": [
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Microsoft SQL Server",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/microsoft-sql-server-copy.png"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/mongodb-logo-655f7d542d-seeklogo.com_.png"
+        },
+        {
+          "name": "NoSQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/nosql-logo.jpg"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/postgresql-logo.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "SQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
         }
       ]
     },
@@ -283,6 +322,57 @@
         {
           "name": "Python",
           "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        }
+      ]
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Insurify",
+      "city": "Sofia",
+      "location": "Hybrid",
+      "url": "https://dev.bg/company/jobads/insurify-senior-backend-engineer/",
+      "posted_at": "2026-12-23",
+      "company_logo": "https://dev.bg/wp-content/uploads/2019/04/insurify-logo-120x29.png",
+      "tech_stack": [
+        {
+          "name": "Amazon DynamoDB",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/dynamodb.png"
+        },
+        {
+          "name": "Django",
+          "icon": "https://dev.bg/wp-content/uploads/2023/07/django-off-copy.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "MySQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/mysql_logo2.png"
+        },
+        {
+          "name": "Node.js",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/nodejs-logo.png"
+        },
+        {
+          "name": "NoSQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/nosql-logo.jpg"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "Redis",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/redis-logo.png"
+        },
+        {
+          "name": "Redshift",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/redshift.png"
+        },
+        {
+          "name": "SQL",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
         }
       ]
     },
