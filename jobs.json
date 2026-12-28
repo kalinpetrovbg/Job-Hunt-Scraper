@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-28T09:57:30.116843+00:00",
+  "generated_at": "2026-12-28T20:55:01.672835+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
     {
@@ -76,7 +76,7 @@
       "location": "Hybrid",
       "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/",
       "posted_at": "2026-12-23",
-      "company_logo": "https://dev.bg/wp-content/uploads/2026/12/wavetech-logo-2-120x12.png",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
       "tech_stack": [
         {
           "name": "English",
@@ -439,45 +439,6 @@
       ]
     },
     {
-      "title": "ServiceNow Developer",
-      "company": "Recruit Experts",
-      "city": "",
-      "location": "Remote",
-      "url": "https://dev.bg/company/jobads/recruit-experts-servicenow-developer/",
-      "posted_at": "2026-11-30",
-      "company_logo": "https://dev.bg/wp-content/uploads/2025/10/re_logo_bluegold-60x40.jpg",
-      "tech_stack": [
-        {
-          "name": "Angular",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/angular-logo.png"
-        },
-        {
-          "name": "English",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
-        },
-        {
-          "name": "Git",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
-        },
-        {
-          "name": "JavaScript",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
-        },
-        {
-          "name": "Perl",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/perl-copy.png"
-        },
-        {
-          "name": "Python",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
-        },
-        {
-          "name": "ServiceNow",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/servicenow-logo.png"
-        }
-      ]
-    },
-    {
       "title": "SOFTWARE ENGINEER – DEV TOOLS IN STACKIT CLOUD (m/f/d)",
       "company": "Schwarz Digits Bulgaria",
       "city": "Sofia",
@@ -501,45 +462,6 @@
         {
           "name": "Terraform",
           "icon": "https://dev.bg/wp-content/uploads/2023/05/terraform-logo.png"
-        }
-      ]
-    },
-    {
-      "title": "Odoo Developer (Python)",
-      "company": "Voidweb",
-      "city": "",
-      "location": "Remote",
-      "url": "https://dev.bg/company/jobads/voidweb-odoo-developer-python/",
-      "posted_at": "2026-11-30",
-      "company_logo": "https://dev.bg/wp-content/uploads/2023/04/color-icon-voidweb-37x40.png",
-      "tech_stack": [
-        {
-          "name": "Bulgarian",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/bg-flag-copy.jpg"
-        },
-        {
-          "name": "English",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
-        },
-        {
-          "name": "Git",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
-        },
-        {
-          "name": "Odoo Framework",
-          "icon": "https://dev.bg/wp-content/uploads/2023/08/odoo-copy.png"
-        },
-        {
-          "name": "PostgreSQL",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/postgresql-logo.png"
-        },
-        {
-          "name": "Python",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
-        },
-        {
-          "name": "XML",
-          "icon": "https://dev.bg/wp-content/uploads/2024/02/xml-copy.png"
         }
       ]
     },
