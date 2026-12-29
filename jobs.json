@@ -1,47 +1,8 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-29T03:47:05.115419+00:00",
+  "generated_at": "2026-12-29T12:46:27.602539+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
-    {
-      "title": "Python Developer",
-      "company": "DIGITALL",
-      "city": "Sofia",
-      "location": "Hybrid",
-      "url": "https://dev.bg/company/jobads/digitall-python-developer/",
-      "posted_at": "2026-12-01",
-      "company_logo": "https://dev.bg/wp-content/uploads/2022/05/digitall_logo-120x16.png",
-      "tech_stack": [
-        {
-          "name": "FastAPI",
-          "icon": "https://dev.bg/wp-content/uploads/2023/08/fastapi.png"
-        },
-        {
-          "name": "PostgreSQL",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/postgresql-logo.png"
-        },
-        {
-          "name": "Pydantic",
-          "icon": "https://dev.bg/wp-content/uploads/2023/07/pydantic-copy.jpg"
-        },
-        {
-          "name": "pytest",
-          "icon": "https://dev.bg/wp-content/uploads/2023/07/pytest_logo.svg-copy.png"
-        },
-        {
-          "name": "Python",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
-        },
-        {
-          "name": "REST APIs",
-          "icon": "https://dev.bg/wp-content/uploads/2026/08/rest-api-logo-copy.png"
-        },
-        {
-          "name": "SQL",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
-        }
-      ]
-    },
     {
       "title": "Lead Back-end Python Developer",
       "company": "DXC Technology",
@@ -435,6 +396,45 @@
         {
           "name": "SQL",
           "icon": "https://dev.bg/wp-content/uploads/2023/05/sql-logo.png"
+        }
+      ]
+    },
+    {
+      "title": "ServiceNow Developer",
+      "company": "Recruit Experts",
+      "city": "",
+      "location": "Remote",
+      "url": "https://dev.bg/company/jobads/recruit-experts-servicenow-developer/",
+      "posted_at": "2026-12-29",
+      "company_logo": "https://dev.bg/wp-content/uploads/2025/10/re_logo_bluegold-60x40.jpg",
+      "tech_stack": [
+        {
+          "name": "Angular",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/angular-logo.png"
+        },
+        {
+          "name": "English",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
+        },
+        {
+          "name": "Git",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/git-copy.png"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
+        },
+        {
+          "name": "Perl",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/perl-copy.png"
+        },
+        {
+          "name": "Python",
+          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
+        },
+        {
+          "name": "ServiceNow",
+          "icon": "https://dev.bg/wp-content/uploads/2023/06/servicenow-logo.png"
         }
       ]
     },
