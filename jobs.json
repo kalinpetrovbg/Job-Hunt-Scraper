@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2027-01-01T11:24:13.668856+00:00",
+  "generated_at": "2027-01-01T20:00:45.502913+00:00",
   "scope": "Python · Mid-level · Sofia / Remote",
   "jobs": [
     {
@@ -37,7 +37,7 @@
       "location": "Hybrid",
       "url": "https://dev.bg/company/jobads/hrlabs-senior-python-engineer/",
       "posted_at": "2026-12-23",
-      "company_logo": "https://dev.bg/wp-content/uploads/2026/10/dhr-logo-84x40.png",
+      "company_logo": "https://dev.bg/wp-content/uploads/2020/04/schwarzdigits_logo_primary_horizontal_pos_rgb-120x26.png",
       "tech_stack": [
         {
           "name": "English",
@@ -106,7 +106,7 @@
       "city": "",
       "location": "Remote",
       "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1-1/",
-      "posted_at": "2026-12-04",
+      "posted_at": "2027-01-01",
       "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
       "tech_stack": [
         {
@@ -133,7 +133,7 @@
       "city": "Sofia",
       "location": "Not specified",
       "url": "https://dev.bg/company/jobads/ict-strypes-genai-engineer-1-1-1/",
-      "posted_at": "2026-12-04",
+      "posted_at": "2027-01-01",
       "company_logo": "https://dev.bg/wp-content/uploads/2020/08/ict-strypes_payoff_rgb-e1722505563793-copy-112x40.png",
       "tech_stack": [
         {
@@ -462,61 +462,6 @@
         {
           "name": "Terraform",
           "icon": "https://dev.bg/wp-content/uploads/2023/05/terraform-logo.png"
-        }
-      ]
-    },
-    {
-      "title": "Backend Developer – IoT Data Platform and AWS Cloud",
-      "company": "WaveTech",
-      "city": "Sofia",
-      "location": "Not specified",
-      "url": "https://dev.bg/company/jobads/wavetech-backend-developer-iot-data-platform-and-aws-cloud/",
-      "posted_at": "2026-12-04",
-      "company_logo": "https://dev.bg/wp-content/uploads/2026/12/wavetech-logo-2-120x12.png",
-      "tech_stack": [
-        {
-          "name": "Amazon DynamoDB",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/dynamodb.png"
-        },
-        {
-          "name": "AWS",
-          "icon": "https://dev.bg/wp-content/uploads/2023/07/aws-icon-2048x2048-274bm1xi-copy.png"
-        },
-        {
-          "name": "AWS Cognito",
-          "icon": "https://dev.bg/wp-content/uploads/2024/10/aws-cognito.png"
-        },
-        {
-          "name": "Bulgarian",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/bg-flag-copy.jpg"
-        },
-        {
-          "name": "English",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/english-icon-png-7-copy.png"
-        },
-        {
-          "name": "JavaScript",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/javascript-logo.png"
-        },
-        {
-          "name": "JSON",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/json-logo.png"
-        },
-        {
-          "name": "Lambda",
-          "icon": "https://dev.bg/wp-content/uploads/2023/06/1024px-half-life_lambda_logo.svg-copy.png"
-        },
-        {
-          "name": "Node.js",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/nodejs-logo.png"
-        },
-        {
-          "name": "Python",
-          "icon": "https://dev.bg/wp-content/uploads/2023/05/python-logo.png"
-        },
-        {
-          "name": "REST APIs",
-          "icon": "https://dev.bg/wp-content/uploads/2026/08/rest-api-logo-copy.png"
         }
       ]
     }
